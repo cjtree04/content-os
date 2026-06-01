@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# 密钥 / 环境变量
+.env
+
+# 运行产出（每条内容的草稿、过程文件）
+runs/active/
+runs/archive/
+
+# 个人输入：定位 / 受众 / 声音画像 —— 使用者自备，不随仓库分发
+strategy/
+voice/voice-profile.md
+
+# 共享记忆里的个人内容
+stores/inbox.md
+stores/workboard.md
+stores/feedback/
